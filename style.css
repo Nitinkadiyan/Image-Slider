@@ -1,0 +1,45 @@
+body{
+    padding:0;
+}
+.container{
+    height: 100vh;
+}
+.slide{
+    display:none;
+    height: auto;width:100%;
+    animation: fade 0.5s ease-out;
+}
+@keyframes fade{
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 70%;
+    }
+    100%{
+        opacity: 100%;
+    }
+}
+#abc{
+    display:block;
+}
+.img{
+    width:100vw;
+    height: 100vh;
+}
+button{
+    position:absolute;
+    top:45%;
+    font-size: 5rem;
+    color: rgb(0, 0, 0);
+    padding:2rem;
+    opacity:0.3;
+    background: none;
+    border: none;
+}
+.prev{
+    left: 2rem
+}
+.next{
+    right: 2rem;
+}
